@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>TopUpCode | Form Top Up</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <a href="index.html" class="logo">
+            <span>TOPUP</span>CODE
+        </a>
+
+        <a href="index.html" class="back-btn">
+            ← Kembali
+        </a>
+    </header>
+
+
+    <!-- Main -->
+    <main class="form-page">
+
+        <div class="form-container">
+
+            <!-- Title -->
+            <div class="form-title">
+                <span>TOP UP GAME</span>
+
+                <h1 id="gameTitle">
+                    Loading...
+                </h1>
+
+                <p>
+                    Masukkan data akun dan pilih nominal top up.
+                </p>
+            </div>
+
+
+            <!-- Account -->
+            <section class="form-card">
+
+                <div class="card-heading">
+                    <span class="number">1</span>
+
+                    <div>
+                        <h2>Data Akun</h2>
+                        <p>Masukkan informasi akun game kamu.</p>
+                    </div>
+                </div>
+
+
+                <div class="input-group">
+
+                    <label for="userId">
+                        User ID
+                    </label>
+
+                    <input
+                        type="text"
+                        id="userId"
+                        placeholder="Masukkan User ID"
+                        autocomplete="off"
+                    >
+
+                </div>
+
+
+                <div
+                    class="input-group"
+                    id="serverGroup"
+                >
+
+                    <label for="serverId">
+                        Server ID
+                    </label>
+
+                    <input
+                        type="text"
+                        id="serverId"
+                        placeholder="Masukkan Server ID"
+                        autocomplete="off"
+                    >
+
+                </div>
+
+            </section>
+
+
+            <!-- Nominal -->
+            <section class="form-card">
+
+                <div class="card-heading">
+                    <span class="number">2</span>
+
+                    <div>
+                        <h2>Pilih Nominal</h2>
+                        <p>Pilih jumlah top up yang kamu inginkan.</p>
+                    </div>
+                </div>
+
+
+                <div class="nominal-grid">
+
+                    <button
+                        type="button"
+                        class="nominal-card"
+                        data-price="3000"
+                        data-item="86 Diamond"
+                    >
+                        <strong>86</strong>
+                        <span>Diamond</span>
+                        <small>Rp3.000</small>
+                    </button>
+
+
+                    <button
+                        type="button"
+                        class="nominal-card"
+                        data-price="5000"
+                        data-item="172 Diamond"
+                    >
+                        <strong>172</strong>
+                        <span>Diamond</span>
+                        <small>Rp5.000</small>
+                    </button>
+
+
+                    <button
+                        type="button"
+                        class="nominal-card"
+                        data-price="10000"
+                        data-item="344 Diamond"
+                    >
+                        <strong>344</strong>
+                        <span>Diamond</span>
+                        <small>Rp10.000</small>
+                    </button>
+
+
+                    <button
+                        type="button"
+                        class="nominal-card"
+                        data-price="20000"
+                        data-item="706 Diamond"
+                    >
+                        <strong>706</strong>
+                        <span>Diamond</span>
+                        <small>Rp20.000</small>
+                    </button>
+
+
+                    <button
+                        type="button"
+                        class="nominal-card"
+                        data-price="50000"
+                        data-item="1.850 Diamond"
+                    >
+                        <strong>1.850</strong>
+                        <span>Diamond</span>
+                        <small>Rp50.000</small>
+                    </button>
+
+
+                    <button
+                        type="button"
+                        class="nominal-card"
+                        data-price="100000"
+                        data-item="3.850 Diamond"
+                    >
+                        <strong>3.850</strong>
+                        <span>Diamond</span>
+                        <small>Rp100.000</small>
+                    </button>
+
+                </div>
+
+            </section>
+
+
+            <!-- Payment -->
+            <section class="form-card">
+
+                <div class="card-heading">
+                    <span class="number">3</span>
+
+                    <div>
+                        <h2>Pembayaran</h2>
+                        <p>Pilih metode pembayaran.</p>
+                    </div>
+                </div>
+
+
+                <div class="payment-list">
+
+                    <button
+                        type="button"
+                        class="payment-card"
+                        data-payment="QRIS"
+                    >
+                        <div class="payment-icon">
+                            QR
+                        </div>
+
+                        <div>
+                            <strong>QRIS</strong>
+                            <span>Scan semua aplikasi pembayaran</span>
+                        </div>
+
+                        <span class="payment-check">
+                            ○
+                        </span>
+                    </button>
+
+
+                    <button
+                        type="button"
+                        class="payment-card"
+                        data-payment="DANA"
+                    >
+                        <div class="payment-icon">
+                            D
+                        </div>
+
+                        <div>
+                            <strong>DANA</strong>
+                            <span>Pembayaran melalui DANA</span>
+                        </div>
+
+                        <span class="payment-check">
+                            ○
+                        </span>
+                    </button>
+
+
+                    <button
+                        type="button"
+                        class="payment-card"
+                        data-payment="OVO"
+                    >
+                        <div class="payment-icon">
+                            O
+                        </div>
+
+                        <div>
+                            <strong>OVO</strong>
+                            <span>Pembayaran melalui OVO</span>
+                        </div>
+
+                        <span class="payment-check">
+                            ○
+                        </span>
+                    </button>
+
+                </div>
+
+            </section>
+
+
+            <!-- Order Summary -->
+            <section class="summary-card">
+
+                <div class="summary-row">
+                    <span>Game</span>
+                    <strong id="summaryGame">
+                        -
+                    </strong>
+                </div>
+
+
+                <div class="summary-row">
+                    <span>Nominal</span>
+                    <strong id="summaryItem">
+                        -
+                    </strong>
+                </div>
+
+
+                <div class="summary-row">
+                    <span>Pembayaran</span>
+                    <strong id="summaryPayment">
+                        -
+                    </strong>
+                </div>
+
+
+                <div class="summary-divider"></div>
+
+
+                <div class="summary-total">
+                    <span>Total</span>
+
+                    <strong id="summaryPrice">
+                        Rp0
+                    </strong>
+                </div>
+
+
+                <button
+                    type="button"
+                    id="orderButton"
+                    class="order-button"
+                >
+                    Lanjutkan Pembayaran →
+                </button>
+
+            </section>
+
+        </div>
+
+    </main>
+
+
+    <!-- Toast -->
+    <div
+        class="toast"
+        id="toast"
+    >
+        <span class="toast-icon">✓</span>
+
+        <div>
+            <strong id="toastTitle">
+                Berhasil
+            </strong>
+
+            <p id="toastMessage">
+                Pilihan berhasil disimpan.
+            </p>
+        </div>
+    </div>
+
+
+    <script>
+
+        "use strict";
+
+
+        /* =========================
+           GET SELECTED GAME
+        ========================= */
+
+        const selectedGame =
+            localStorage.getItem("selectedGame");
+
+
+        const gameTitle =
+            document.getElementById("gameTitle");
+
+        const summaryGame =
+            document.getElementById("summaryGame");
+
+
+        if (selectedGame) {
+
+            gameTitle.textContent =
+                selectedGame;
+
+            summaryGame.textContent =
+                selectedGame;
+
+        } else {
+
+            gameTitle.textContent =
+                "Pilih Game";
+
+            summaryGame.textContent =
+                "-";
+        }
+
+
+        /* =========================
+           NOMINAL
+        ========================= */
+
+        const nominalCards =
+            document.querySelectorAll(
+                ".nominal-card"
+            );
+
+
+        const summaryItem =
+            document.getElementById(
+                "summaryItem"
+            );
+
+
+        const summaryPrice =
+            document.getElementById(
+                "summaryPrice"
+            );
+
+
+        let selectedPrice = 0;
+        let selectedItem = "";
+
+
+        nominalCards.forEach(function (card) {
+
+            card.addEventListener(
+                "click",
+                function () {
+
+                    nominalCards.forEach(
+                        function (item) {
+                            item.classList.remove(
+                                "active"
+                            );
+                        }
+                    );
+
+
+                    card.classList.add(
+                        "active"
+                    );
+
+
+                    selectedPrice =
+                        Number(
+                            card.dataset.price
+                        );
+
+
+                    selectedItem =
+                        card.dataset.item;
+
+
+                    summaryItem.textContent =
+                        selectedItem;
+
+
+                    summaryPrice.textContent =
+                        "Rp" +
+                        selectedPrice.toLocaleString(
+                            "id-ID"
+                        );
+                }
+            );
+        });
+
+
+        /* =========================
+           PAYMENT
+        ========================= */
+
+        const paymentCards =
+            document.querySelectorAll(
+                ".payment-card"
+            );
+
+
+        const summaryPayment =
+            document.getElementById(
+                "summaryPayment"
+            );
+
+
+        let selectedPayment = "";
+
+
+        paymentCards.forEach(function (card) {
+
+            card.addEventListener(
+                "click",
+                function () {
+
+                    paymentCards.forEach(
+                        function (item) {
+                            item.classList.remove(
+                                "active"
+                            );
+                        }
+                    );
+
+
+                    card.classList.add(
+                        "active"
+                    );
+
+
+                    selectedPayment =
+                        card.dataset.payment;
+
+
+                    summaryPayment.textContent =
+                        selectedPayment;
+                }
+            );
+        });
+
+
+        /* =========================
+           TOAST
+        ========================= */
+
+        const toast =
+            document.getElementById(
+                "toast"
+            );
+
+        const toastTitle =
+            document.getElementById(
+                "toastTitle"
+            );
+
+        const toastMessage =
+            document.getElementById(
+                "toastMessage"
+            );
+
+
+        let toastTimer;
+
+
+        function showToast(
+            title,
+            message
+        ) {
+
+            toastTitle.textContent =
+                title;
+
+            toastMessage.textContent =
+                message;
+
+            toast.classList.add(
+                "show"
+            );
+
+
+            clearTimeout(
+                toastTimer
+            );
+
+
+            toastTimer = setTimeout(
+                function () {
+
+                    toast.classList.remove(
+                        "show"
+                    );
+
+                },
+                2500
+            );
+        }
+
+
+        /* =========================
+           ORDER BUTTON
+        ========================= */
+
+        const orderButton =
+            document.getElementById(
+                "orderButton"
+            );
+
+
+        orderButton.addEventListener(
+            "click",
+            function () {
+
+                const userId =
+                    document.getElementById(
+                        "userId"
+                    ).value.trim();
+
+
+                const serverId =
+                    document.getElementById(
+                        "serverId"
+                    ).value.trim();
+
+
+                if (!selectedGame) {
+
+                    showToast(
+                        "Game belum dipilih",
+                        "Silakan kembali dan pilih game."
+                    );
+
+                    return;
+                }
+
+
+                if (!userId) {
+
+                    showToast(
+                        "User ID belum diisi",
+                        "Masukkan User ID terlebih dahulu."
+                    );
+
+                    return;
+                }
+
+
+                if (!selectedItem) {
+
+                    showToast(
+                        "Nominal belum dipilih",
+                        "Pilih nominal top up terlebih dahulu."
+                    );
+
+                    return;
+                }
+
+
+                if (!selectedPayment) {
+
+                    showToast(
+                        "Pembayaran belum dipilih",
+                        "Pilih metode pembayaran terlebih dahulu."
+                    );
+
+                    return;
+                }
+
+
+                localStorage.setItem(
+                    "userId",
+                    userId
+                );
+
+
+                localStorage.setItem(
+                    "serverId",
+                    serverId
+                );
+
+
+                localStorage.setItem(
+                    "selectedItem",
+                    selectedItem
+                );
+
+
+                localStorage.setItem(
+                    "selectedPrice",
+                    selectedPrice
+                );
+
+
+                localStorage.setItem(
+                    "selectedPayment",
+                    selectedPayment
+                );
+
+
+                showToast(
+                    "Pesanan siap",
+                    "Data pesanan berhasil disimpan."
+                );
+
+
+                setTimeout(
+                    function () {
+
+                        window.location.href =
+                            "payment.html";
+
+                    },
+                    1000
+                );
+            }
+        );
+
+
+        /* =========================
+           PAGE FADE IN
+        ========================= */
+
+        document.addEventListener(
+            "DOMContentLoaded",
+            function () {
+
+                document.body.style.opacity =
+                    "0";
+
+                requestAnimationFrame(
+                    function () {
+
+                        document.body.style.transition =
+                            "opacity 0.4s ease";
+
+                        document.body.style.opacity =
+                            "1";
+                    }
+                );
+            }
+        );
+
+    </script>
+
+</body>
+</html>

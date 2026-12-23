@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VPICARUS.ID | Top Up Game Cepat</title>
+<meta name="description" content="Top up game cepat, mudah, dan aman di VPICARUS.ID.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Loading -->
+<div class="loading-screen" id="loadingScreen">
+  <div class="loader"></div>
+  <h2>VPICARUS</h2>
+  <p>Memuat halaman...</p>
+</div>
+
+<!-- Header -->
+<header class="header">
+  <a href="index.html" class="brand">
+    <img src="logo.png" alt="VPICARUS.ID" onerror="this.style.display='none'">
+    <div class="brand-text">
+      <strong>VPICARUS<span>.ID</span></strong>
+      <small>TOP UP GAME</small>
+    </div>
+  </a>
+  <button class="menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+  <nav class="nav" id="navMenu">
+    <a href="#home">Home</a>
+    <a href="#games">Game</a>
+    <a href="#about">Tentang</a>
+  </nav>
+</header>
+
+<main>
+<!-- Hero -->
+<section class="hero" id="home">
+  <div class="hero-content">
+    <span class="badge">⚡ TOP UP CEPAT</span>
+    <h1>Top Up Game <span>Mudah & Cepat</span></h1>
+    <p>Isi saldo game favoritmu dengan proses cepat, praktis, dan aman di VPICARUS.ID.</p>
+    <a href="#games" class="hero-btn">Mulai Top Up →</a>
+  </div>
+</section>
+
+<!-- Games -->
+<section class="games-section" id="games">
+  <div class="section-title">
+    <span>GAME POPULER</span>
+    <h2>Pilih Game Kamu</h2>
+    <p>Pilih game yang ingin kamu top up.</p>
+  </div>
+
+  <div class="game-grid">
+    <button class="game-card" data-game="Mobile Legends" type="button">
+      <div class="game-icon ml">ML</div>
+      <div class="game-info"><h3>Mobile Legends</h3><p>Diamond</p></div>
+      <span class="arrow">›</span>
+    </button>
+    <button class="game-card" data-game="Free Fire" type="button">
+      <div class="game-icon ff">FF</div>
+      <div class="game-info"><h3>Free Fire</h3><p>Diamond</p></div>
+      <span class="arrow">›</span>
+    </button>
+    <button class="game-card" data-game="PUBG Mobile" type="button">
+      <div class="game-icon pubg">PUBG</div>
+      <div class="game-info"><h3>PUBG Mobile</h3><p>UC</p></div>
+      <span class="arrow">›</span>
+    </button>
+    <button class="game-card" data-game="Valorant" type="button">
+      <div class="game-icon valo">V</div>
+      <div class="game-info"><h3>Valorant</h3><p>Valorant Points</p></div>
+      <span class="arrow">›</span>
+    </button>
+    <button class="game-card" data-game="Genshin Impact" type="button">
+      <div class="game-icon genshin">GI</div>
+      <div class="game-info"><h3>Genshin Impact</h3><p>Genesis Crystal</p></div>
+      <span class="arrow">›</span>
+    </button>
+    <button class="game-card" data-game="Honor of Kings" type="button">
+      <div class="game-icon hok">HOK</div>
+      <div class="game-info"><h3>Honor of Kings</h3><p>Tokens</p></div>
+      <span class="arrow">›</span>
+    </button>
+  </div>
+</section>
+
+<!-- Features -->
+<section class="features" id="about">
+  <div class="section-title">
+    <span>KENAPA KAMI?</span>
+    <h2>Top Up Tanpa Ribet</h2>
+  </div>
+  <div class="feature-grid">
+    <div class="feature">
+      <div class="feature-icon">⚡</div>
+      <h3>Proses Cepat</h3>
+      <p>Pesanan diproses cepat setelah pembayaran.</p>
+    </div>
+    <div class="feature">
+      <div class="feature-icon">🔒</div>
+      <h3>Aman</h3>
+      <p>Data pesanan kamu diproses dengan aman.</p>
+    </div>
+    <div class="feature">
+      <div class="feature-icon">💳</div>
+      <h3>Banyak Pembayaran</h3>
+      <p>Pilih metode pembayaran yang tersedia.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- Modal Top Up -->
+<div class="modal" id="topupModal">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" aria-label="Tutup">✕</button>
+    <span class="modal-badge" id="modalGame">Game</span>
+    <h2 id="modalTitle">Top Up</h2>
+
+    <label class="field-label">Masukkan ID / User ID</label>
+    <input type="text" id="userId" class="field-input" placeholder="Contoh: 12345678">
+
+    <label class="field-label">Pilih Nominal</label>
+    <div class="nominal-grid" id="nominalGrid"></div>
+
+    <button class="order-btn" id="orderBtn" type="button">Pesan Sekarang</button>
+  </div>
+</div>
+
+<!-- Toast -->
+<div class="toast" id="toast">
+  <span class="toast-icon">✓</span>
+  <div>
+    <strong id="toastTitle">Berhasil</strong>
+    <p id="toastMessage">Memuat...</p>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="logo"><span>VPICARUS</span>.ID</div>
+  <p>© 2026 VPICARUS.ID. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
